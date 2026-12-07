@@ -50,7 +50,7 @@
       "4": "done"
     },
     "wellbeing-watch": {
-      "1": null,
+      "1": "done",
       "2": null,
       "3": null,
       "4": null
@@ -74,7 +74,7 @@
       "4": "done"
     },
     "search-engines-decoded": {
-      "1": null,
+      "1": "done",
       "2": null,
       "3": null,
       "4": null
@@ -135,7 +135,7 @@
     },
     "bias-hunters": {
       "1": "done",
-      "2": null,
+      "2": "done",
       "3": "done",
       "4": "done"
     },
@@ -171,7 +171,7 @@
     },
     "behind-the-curtain": {
       "1": "done",
-      "2": null,
+      "2": "done",
       "3": "done",
       "4": "done"
     },
@@ -191,16 +191,16 @@
       "1": null,
       "2": null,
       "3": "done",
-      "4": null
+      "4": "done"
     },
     "master-the-prompt": {
       "1": "done",
-      "2": null,
+      "2": "done",
       "3": null,
       "4": "done"
     },
     "create-with-ai": {
-      "1": null,
+      "1": "done",
       "2": null,
       "3": null,
       "4": "done"
@@ -212,8 +212,8 @@
       "4": null
     },
     "ml-decoder": {
-      "1": null,
-      "2": null,
+      "1": "done",
+      "2": "done",
       "3": "done",
       "4": "done"
     },
@@ -248,7 +248,7 @@
       "4": null
     },
     "trust-protocol": {
-      "1": null,
+      "1": "done",
       "2": null,
       "3": null,
       "4": null
@@ -260,7 +260,7 @@
       "4": null
     },
     "prompt-architect": {
-      "1": null,
+      "1": "done",
       "2": null,
       "3": null,
       "4": null
@@ -322,7 +322,7 @@
     "build-roadmap": {
       "1": null,
       "2": null,
-      "3": null,
+      "3": "done",
       "4": null
     },
     "ml-taxonomist": {
@@ -335,19 +335,19 @@
       "1": null,
       "2": null,
       "3": "done",
-      "4": null
+      "4": "done"
     },
     "task-automator": {
       "1": null,
       "2": null,
-      "3": null,
+      "3": "done",
       "4": null
     },
     "build-ethics": {
-      "1": null,
+      "1": "done",
       "2": null,
       "3": "done",
-      "4": null
+      "4": "done"
     },
     "oversight-anchor": {
       "1": "done",
@@ -358,7 +358,7 @@
     "automation-mentor": {
       "1": null,
       "2": null,
-      "3": null,
+      "3": "done",
       "4": null
     },
     "train-the-crew": {
@@ -380,7 +380,7 @@
       "4": null
     },
     "quest-leader": {
-      "1": null,
+      "1": "done",
       "2": null,
       "3": null,
       "4": null
@@ -419,6 +419,30 @@
   "journal": [
     {
       "team": 2,
+      "skill": "bias-hunters",
+      "status": "done",
+      "note": "Introduction to AI · Inside the Machine 2.0 · Oct 2026"
+    },
+    {
+      "team": 2,
+      "skill": "master-the-prompt",
+      "status": "done",
+      "note": "Introduction to AI · Inside the Machine 2.0 · Oct 2026"
+    },
+    {
+      "team": 2,
+      "skill": "ml-decoder",
+      "status": "done",
+      "note": "micro:bit CreateAI · Create a Game Box · Oct 2026"
+    },
+    {
+      "team": 2,
+      "skill": "behind-the-curtain",
+      "status": "done",
+      "note": "micro:bit CreateAI · Create a Game Box · Oct 2026"
+    },
+    {
+      "team": 2,
       "skill": "trace-the-training",
       "status": "in-progress",
       "note": "micro:bit CreateAI · Create a Game Box · Aug 2026"
@@ -428,6 +452,42 @@
       "skill": "hunt-for-ai-in-the-wild",
       "status": "done",
       "note": "Image Recognition with mBot · Aug 2026"
+    },
+    {
+      "team": 1,
+      "skill": "search-engines-decoded",
+      "status": "done",
+      "note": "Exploring AI and SDGs · La Rochelle · Jul 2026"
+    },
+    {
+      "team": 1,
+      "skill": "wellbeing-watch",
+      "status": "done",
+      "note": "Exploring AI and SDGs · La Rochelle · Jul 2026"
+    },
+    {
+      "team": 1,
+      "skill": "prompt-architect",
+      "status": "done",
+      "note": "Exploring AI and SDGs · La Rochelle · Jul 2026"
+    },
+    {
+      "team": 1,
+      "skill": "trust-protocol",
+      "status": "done",
+      "note": "Exploring AI and SDGs · La Rochelle · Jul 2026"
+    },
+    {
+      "team": 1,
+      "skill": "build-ethics",
+      "status": "done",
+      "note": "Exploring AI and SDGs · La Rochelle · Jul 2026"
+    },
+    {
+      "team": 1,
+      "skill": "quest-leader",
+      "status": "done",
+      "note": "Exploring AI and SDGs · La Rochelle · Jul 2026"
     },
     {
       "team": 1,
@@ -442,10 +502,34 @@
       "note": "WikiYouthBot Intensive Week · La Rochelle · Jul 2026"
     },
     {
+      "team": 3,
+      "skill": "build-roadmap",
+      "status": "done",
+      "note": "From Prototyping to Testing · Jun 2026"
+    },
+    {
+      "team": 3,
+      "skill": "task-automator",
+      "status": "done",
+      "note": "Designing an AI for a Robot · Jun 2026"
+    },
+    {
+      "team": 3,
+      "skill": "automation-mentor",
+      "status": "done",
+      "note": "From Prototyping to Testing · Jun 2026"
+    },
+    {
       "team": 1,
       "skill": "sector-scanner",
       "status": "in-progress",
       "note": "French Robotic Cup · May 2026"
+    },
+    {
+      "team": 4,
+      "skill": "algorithm-atlas",
+      "status": "done",
+      "note": "BIAS: Genre Matters · Apr 2026"
     },
     {
       "team": 1,
@@ -467,15 +551,39 @@
     },
     {
       "team": 4,
+      "skill": "build-ethics",
+      "status": "done",
+      "note": "Illusion is all that matters · Mar 2026"
+    },
+    {
+      "team": 1,
+      "skill": "create-with-ai",
+      "status": "done",
+      "note": "The Stupid Invention Part 1 · Mar 2026"
+    },
+    {
+      "team": 4,
       "skill": "ml-taxonomist",
       "status": "done",
       "note": "LLM, Robotics & Machine Learning · Mar 2026"
     },
     {
       "team": 4,
+      "skill": "sector-scanner",
+      "status": "done",
+      "note": "Keep an Eye on AI - Phase #1 · Feb 2026"
+    },
+    {
+      "team": 4,
       "skill": "spot-the-ai",
       "status": "done",
       "note": "Keep an Eye on AI · Feb 2026"
+    },
+    {
+      "team": 1,
+      "skill": "ml-decoder",
+      "status": "done",
+      "note": "Discovery of Algorithms #1 · Reinforcement Learning · Jan 2026"
     },
     {
       "team": 1,
