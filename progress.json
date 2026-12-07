@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-09-02",
+  "lastUpdated": "2026-12-07",
   "labs": {
     "1": "Le retour des Pacman's",
     "2": "Digitale Wolven",
@@ -38,7 +38,7 @@
       "4": "done"
     },
     "the-planet-cost": {
-      "1": null,
+      "1": "done",
       "2": null,
       "3": null,
       "4": null
@@ -81,7 +81,7 @@
     },
     "spot-the-collaborator": {
       "1": null,
-      "2": null,
+      "2": "done",
       "3": null,
       "4": null
     },
@@ -92,13 +92,13 @@
       "4": "done"
     },
     "crack-the-copyright-code": {
-      "1": null,
+      "1": "done",
       "2": null,
       "3": null,
       "4": null
     },
     "the-glass-box": {
-      "1": null,
+      "1": "done",
       "2": null,
       "3": null,
       "4": null
@@ -111,13 +111,13 @@
     },
     "trace-the-training": {
       "1": "done",
-      "2": "in-progress",
+      "2": "done",
       "3": "done",
       "4": "done"
     },
     "plausible-but-wrong": {
       "1": "done",
-      "2": null,
+      "2": "done",
       "3": "done",
       "4": "done"
     },
@@ -129,12 +129,12 @@
     },
     "truth-detector": {
       "1": "done",
-      "2": null,
+      "2": "done",
       "3": "done",
       "4": "done"
     },
     "bias-hunters": {
-      "1": null,
+      "1": "done",
       "2": null,
       "3": "done",
       "4": "done"
@@ -158,7 +158,7 @@
       "4": null
     },
     "creators-compass": {
-      "1": null,
+      "1": "done",
       "2": null,
       "3": null,
       "4": null
@@ -218,7 +218,7 @@
       "4": "done"
     },
     "cyber-shield": {
-      "1": null,
+      "1": "done",
       "2": null,
       "3": null,
       "4": null
@@ -242,7 +242,7 @@
       "4": null
     },
     "cyber-battlefield": {
-      "1": null,
+      "1": "done",
       "2": null,
       "3": null,
       "4": null
@@ -334,7 +334,7 @@
     "algorithm-atlas": {
       "1": null,
       "2": null,
-      "3": null,
+      "3": "done",
       "4": null
     },
     "task-automator": {
@@ -346,13 +346,13 @@
     "build-ethics": {
       "1": null,
       "2": null,
-      "3": null,
+      "3": "done",
       "4": null
     },
     "oversight-anchor": {
       "1": "done",
       "2": null,
-      "3": null,
+      "3": "done",
       "4": null
     },
     "automation-mentor": {
